@@ -1,1 +1,1 @@
-Welcome to the junkins wiki!!
+Welcome to the jenkins Training!!
